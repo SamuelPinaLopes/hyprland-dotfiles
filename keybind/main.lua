@@ -8,4 +8,4 @@ require("keybind.multimedia")
 
 require("keybind.system.main")
 
-require("keybind.submap.main")
+--require("keybind.submap.main")

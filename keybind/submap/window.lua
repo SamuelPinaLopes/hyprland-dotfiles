@@ -19,10 +19,10 @@ hl.define_submap(
 hl.define_submap(
     "moveWindow",
     function() -- 
-        hl.bind(ky.key.a, hl.dsp.window.move()) -- right
-        hl.bind(ky.key.f, hl.dsp.window.move()) -- left
-        hl.bind(ky.key.d, hl.dsp.window.move()) -- up
-        hl.bind(ky.key.s, hl.dsp.window.move()) -- down
+        hl.bind(ky.key.f, hl.dsp.window.move({direction = "right"})) -- right
+        hl.bind(ky.key.a, hl.dsp.window.move({direction = "left"})) -- left
+        hl.bind(ky.key.d, hl.dsp.window.move({direction = "up"})) -- up
+        hl.bind(ky.key.s, hl.dsp.window.move({direction = "down"})) -- down
 
         -- restore to normal behavior
         hl.bind(ky.key.esc, hl.dsp.submap("reset"))
@@ -34,13 +34,13 @@ hl.define_submap(
 hl.define_submap(
     "movefocus",
     function() -- 
-        hl.bind(ky.key.v, hl.dsp.focus()) -- right
-        hl.bind(ky.key.z, hl.dsp.focus()) -- left
-        hl.bind(ky.key.c, hl.dsp.focus()) -- up
-        hl.bind(ky.key.x, hl.dsp.focus()) -- down
+        --hl.bind(ky.key.v, hl.dsp.focus()) -- right
+        --hl.bind(ky.key.z, hl.dsp.focus()) -- left
+        --hl.bind(ky.key.c, hl.dsp.focus()) -- up
+        --hl.bind(ky.key.x, hl.dsp.focus()) -- down
 
         -- restore to normal behavior
-        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        --hl.bind(ky.key.esc, hl.dsp.submap("reset"))
 
     end
 )
