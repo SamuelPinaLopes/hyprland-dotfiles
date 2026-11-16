@@ -4,6 +4,7 @@ local ky = require("keybind.keys")
 hl.define_submap(
     "resizeWindow",
     function() -- window?, x, y, relative?
+
         hl.bind(ky.key.q, hl.dsp.window.resize()) -- right
         hl.bind(ky.key.r, hl.dsp.window.resize()) -- left
         hl.bind(ky.key.e, hl.dsp.window.resize()) -- up
@@ -18,7 +19,7 @@ hl.define_submap(
 -- second row: move windows
 hl.define_submap(
     "moveWindow",
-    function() -- 
+    function() -- window?, direction/workspace/monitor/x, y, group_aware?/follow?/relative?
         hl.bind(ky.key.f, hl.dsp.window.move({direction = "right"})) -- right
         hl.bind(ky.key.a, hl.dsp.window.move({direction = "left"})) -- left
         hl.bind(ky.key.d, hl.dsp.window.move({direction = "up"})) -- up
@@ -32,15 +33,15 @@ hl.define_submap(
 
 -- third row: move focus
 hl.define_submap(
-    "movefocus",
-    function() -- 
-        --hl.bind(ky.key.v, hl.dsp.focus()) -- right
-        --hl.bind(ky.key.z, hl.dsp.focus()) -- left
-        --hl.bind(ky.key.c, hl.dsp.focus()) -- up
-        --hl.bind(ky.key.x, hl.dsp.focus()) -- down
+    "moveFocus",
+    function() -- direction/moitor/workspace/window/urgent_or_last, on_current_monitor/last
+        hl.bind(ky.key.f, hl.dsp.focus({direction = "right"})) -- right
+        hl.bind(ky.key.a, hl.dsp.focus({direction = "left"})) -- left
+        hl.bind(ky.key.d, hl.dsp.focus({direction = "up"})) -- up
+        hl.bind(ky.key.s, hl.dsp.focus({direction = "down"})) -- down
 
         -- restore to normal behavior
-        --hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
 
     end
 )

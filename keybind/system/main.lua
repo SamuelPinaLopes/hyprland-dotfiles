@@ -1,4 +1,4 @@
-require("keybind.system.window") -- deprecated
+require("keybind.system.window")
 require("keybind.system.wm_layout") -- deprecated
 require("keybind.system.focus") -- deprecated
 require("keybind.system.lock")
