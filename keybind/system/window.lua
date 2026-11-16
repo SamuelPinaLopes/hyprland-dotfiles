@@ -10,6 +10,7 @@ local closeWindowBind = hl.bind(ky.key.alt .. " + W", hl.dsp.window.close())
 -- syntax: hl.bind("key to press", hl.dsp.submap("name of your submap"))
 hl.bind(ky.key.alt .. "+" .. ky.key.a, hl.dsp.submap("moveWindow"))
 hl.bind(ky.key.alt .. "+" .. ky.key.s, hl.dsp.submap("moveFocus"))
+hl.bind(ky.key.alt .. "+" .. ky.key.d, hl.dsp.submap("resizeWindow"))
 
 -- mouse
 -- Drag windows: mouse

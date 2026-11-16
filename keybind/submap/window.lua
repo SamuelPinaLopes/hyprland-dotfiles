@@ -5,10 +5,10 @@ hl.define_submap(
     "resizeWindow",
     function() -- window?, x, y, relative?
 
-        hl.bind(ky.key.q, hl.dsp.window.resize()) -- right
-        hl.bind(ky.key.r, hl.dsp.window.resize()) -- left
-        hl.bind(ky.key.e, hl.dsp.window.resize()) -- up
-        hl.bind(ky.key.w, hl.dsp.window.resize()) -- down
+        hl.bind(ky.key.f, hl.dsp.window.resize({x = 40, y = 0, relative = true}), {repeating = true}) -- right
+        hl.bind(ky.key.a, hl.dsp.window.resize({x = -40, y = 0, relative = true}), {repeating = true}) -- left
+        hl.bind(ky.key.d, hl.dsp.window.resize({x = 0, y = -20, relative = true}), {repeating = true}) -- up
+        hl.bind(ky.key.s, hl.dsp.window.resize({x = 0, y = 20, relative = true}), {repeating = true}) -- down
 
         -- restore to normal behavior
         hl.bind(ky.key.esc, hl.dsp.submap("reset")) -- came back to normal behavior
@@ -31,7 +31,7 @@ hl.define_submap(
     end
 )
 
--- third row: move focus
+-- third row: change focus
 hl.define_submap(
     "moveFocus",
     function() -- direction/moitor/workspace/window/urgent_or_last, on_current_monitor/last
