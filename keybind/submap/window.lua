@@ -12,6 +12,7 @@ hl.define_submap(
 
         -- restore to normal behavior
         hl.bind(ky.key.esc, hl.dsp.submap("reset")) -- came back to normal behavior
+        hl.bind("catchall", hl.dsp.submap("reset")) -- came back to normal if any UNKNOWN key is pressed
 
     end
 )
@@ -27,6 +28,7 @@ hl.define_submap(
 
         -- restore to normal behavior
         hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind("catchall", hl.dsp.submap("reset")) -- came back to normal if any UNKNOWN key is pressed
 
     end
 )
@@ -42,6 +44,7 @@ hl.define_submap(
 
         -- restore to normal behavior
         hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind("catchall", hl.dsp.submap("reset")) -- came back to normal if any UNKNOWN key is pressed
 
     end
 )
