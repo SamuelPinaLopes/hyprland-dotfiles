@@ -1,6 +1,7 @@
 local ky = require("keybind.keys")
+local dev= require("device.list")
 
--- first keyboard key row: resize windows
+-- resize windows
 hl.define_submap(
     "resizeWindow",
     function() -- window?, x, y, relative?
@@ -17,7 +18,7 @@ hl.define_submap(
     end
 )
 
--- second row: move windows
+-- move windows around
 hl.define_submap(
     "moveWindow",
     function() -- window?, direction/workspace/monitor/x, y, group_aware?/follow?/relative?
@@ -33,7 +34,47 @@ hl.define_submap(
     end
 )
 
--- third row: change focus
+-- move windows to another workspace
+hl.define_submap(
+    "moveToWorkspace",
+    function() -- move({ window?, workspace, follow? })
+        
+        for index = 1, 9, 1 do
+            hl.bind(tostring(index), hl.dsp.window.move({workspace = index, follow = true}))
+        end
+        
+        for index = 1, 9, 1 do
+            hl.bind(ky.key.alt .. "+" .. tostring(index), hl.dsp.window.move({workspace = index, follow = false}))
+        end
+
+        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind("catchall", hl.dsp.submap("reset"))
+
+    end
+)
+-- follow? meaning:
+-- follow = false: Sends the window to the target workspace in the background, while you stay on your current workspace.
+-- follow = true: Sends the window to the target workspace and immediately switches your view and focus to that workspace.
+
+-- move windows to another monitor
+hl.define_submap(
+    "moveToMonitor",
+    function() -- move({ window?, monitor, follow? })	
+        for index = 1, 9, 1 do
+            hl.bind(tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = true}))
+        end
+        
+        for index = 1, 9, 1 do
+            hl.bind(ky.key.alt .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
+        end
+        
+        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind("catchall", hl.dsp.submap("reset"))
+
+    end
+)
+
+-- change focus
 hl.define_submap(
     "moveFocus",
     function() -- direction/moitor/workspace/window/urgent_or_last, on_current_monitor/last
