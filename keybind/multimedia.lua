@@ -9,5 +9,5 @@ hl.bind( ky.fkey.f1, hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
 hl.bind("XF86AudioMicMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"),   { locked = true, repeating = true })
 
 -- screen brightness
-hl.bind( ky.fkey.f5, hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+"), { locked = true, repeating = true })
-hl.bind( ky.fkey.f4, hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"), { locked = true, repeating = true })
+hl.bind( ky.fkey.f5, hl.dsp.exec_cmd("brightnessctl -n2 set 5%+"), { locked = true, repeating = true })
+hl.bind( ky.fkey.f4, hl.dsp.exec_cmd("brightnessctl -n2 set 5%-"), { locked = true, repeating = true })
