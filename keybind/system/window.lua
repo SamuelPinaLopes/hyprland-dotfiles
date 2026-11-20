@@ -3,7 +3,6 @@ local dev = require("device.list")
 require("keybind.submap.main")
 -- syntax: hl.bind("key to press", hl.dsp.submap("name of your submap"))
 
-
 -- close window
 hl.bind(ky.key.alt .. " + W", hl.dsp.window.close())
 -- local closeWindowBind =
