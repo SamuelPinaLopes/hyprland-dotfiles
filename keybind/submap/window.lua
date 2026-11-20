@@ -38,11 +38,11 @@ hl.define_submap(
 hl.define_submap(
     "moveToWorkspace",
     function() -- move({ window?, workspace, follow? })
-        
+        -- moves window and focus
         for index = 1, 9, 1 do
             hl.bind(tostring(index), hl.dsp.window.move({workspace = index, follow = true}))
         end
-        
+        -- only moves the window and keeps focus on current workspace
         for index = 1, 9, 1 do
             hl.bind(ky.key.alt .. "+" .. tostring(index), hl.dsp.window.move({workspace = index, follow = false}))
         end
@@ -60,10 +60,11 @@ hl.define_submap(
 hl.define_submap(
     "moveToMonitor",
     function() -- move({ window?, monitor, follow? })	
+        -- moves window and focus to anothe monitor
         for index = 1, 9, 1 do
             hl.bind(tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = true}))
         end
-        
+        -- only moves the window and keeps focus on current monitor
         for index = 1, 9, 1 do
             hl.bind(ky.key.alt .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
         end
