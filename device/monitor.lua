@@ -19,9 +19,12 @@ hl.monitor(
         output      = dev.screen,
         mode        = "1920x1080@60",   -- options "preferred"/"highres"/"highrr"/"maxwidth"
         position    = "0x0",
-        transform   = 0,                -- see https://wiki.hypr.land/configuring/core/monitors/positioning/#positions
+        --transform   = 0,                -- see https://wiki.hypr.land/configuring/core/monitors/positioning/#positions
         scale       = "1.0",             -- options are: auto and float value
         --reserved_area = { top = 10, bottom = 10, left = 0, right = 0 }
+        --cm          = "wide",
+        --sdrbrightness = 1,
+        --sdrsaturation = 1.3,
         bitdepth    = 10,
     }
 )
@@ -39,7 +42,6 @@ hl.monitor(
         bitdepth    = 8,
     }
 )
-
 
 -- note for positioning: In Hyprland, monitor positions are calculated in pixels, with the top-left corner of your primary screen acting as the origin point 0,0.
 --  X | Y
