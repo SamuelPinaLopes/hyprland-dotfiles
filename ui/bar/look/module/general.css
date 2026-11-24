@@ -1,0 +1,28 @@
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
+
+#clock,
+#battery,
+/*
+#cpu,
+#memory,
+#disk,
+#temperature,
+#wireplumber,
+#tray,
+#scratchpad,
+*/
+#backlight,
+#network,
+#pulseaudio,
+#custom-media,
+#submap,
+#idle_inhibitor,
+#power-profiles-daemon,
+#mpd {
+    padding: 0 10px;
+    color: #ffffff;
+}
