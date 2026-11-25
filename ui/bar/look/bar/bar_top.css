@@ -1,12 +1,40 @@
-/* If workspaces is the leftmost module, omit left margin */
-.modules-left > widget:first-child > #workspaces {
-    margin-left: 0;
-}
+/*
+ * color palette
+ * [black "#0a0908", red "#49111c", white "#f2f4f3", brown white "#a9927d", dark brown "#5e503f"]  green #30882E
+ * */
+@import "../module/general.css";
+@import "../module/animation.css";
+@import "../module/audio.css";
+@import "../module/battery.css";
+@import "../module/clock.css";
+@import "../module/custom.css";
+@import "../module/idle.css";
+@import "../module/keyboard.css";
+@import "../module/language.css";
+@import "../module/network.css";
+@import "../module/privacy.css";
+@import "../module/scratchpad.css";
+@import "../module/submap.css";
+@import "../module/tray.css";
+@import "../module/window.css";
+@import "../module/workspace.css";
+@import "../module/backlight.css";
 
-/* If workspaces is the rightmost module, omit right margin */
-.modules-right > widget:last-child > #workspaces {
-    margin-right: 0;
+
+/* If workspaces is the leftmost module, omit left margin */
+/*.modules-left > widget:first-child > #workspaces {
+    margin-left: 5px;
 }
+.modules-left > widget:last-child > #workspaces {
+    margin-right: 5px;
+}
+*/
+
+/* If workspaces is the rightmost module, omit right margin
+.modules-right > widget:last-child > #workspaces {
+    margin-right: 5px;
+}
+*/
 
 window#waybar {
     background-color: transparent;
@@ -20,13 +48,13 @@ window#waybar {
 }
 
 window#waybar > box {
-    margin-top: 4px;
+    margin-top: 5px;
     margin-left: 12px;
     margin-right: 12px;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
 
-    border-radius: 12px;
-    background-color: rgba(30, 30, 46, 0.9);
+    border-radius: 18px;
+    background-color: #49111c;/*rgba(30, 30, 46, 0.9);*/
 }
 
 window#waybar.hidden {
