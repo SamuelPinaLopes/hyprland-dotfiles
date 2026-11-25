@@ -9,11 +9,9 @@
         "format-icons": {
             "1": "",
             "2": "",
-            "3": "",
+            "3": "",
             "4": "",
-            "urgent": "",
-            "focused": "",
-            "default": ""
+            "default": ""
         },
 
         "persistent-workspaces": {

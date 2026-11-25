@@ -16,7 +16,7 @@
     "layer": "top",     // waybar at top layer or bottom with bottom as value
     "output": "eDP-1",  // which display should waybar show this bar
     "position": "top",  // waybar position (top|bottom|left|right)
-    "height": 40,   // waybar height (to be removed for auto height)
+    "height": 70,   // waybar height (to be removed for auto height)
     "width": 1560, // waybar width - originally 1120
     "spacing": 5, // gaps between modules (5px)
     //"mode": ,
@@ -29,19 +29,19 @@
         "hyprland/workspaces",
         "hyprland/submap",
         //"custom/media",
+        "hyprland/window",
         "keyboard-state"
     ],
     "modules-center": [
-        "clock",
-        "hyprland/window"
+        "clock"
     ],
     "modules-right": [
         "pulseaudio",
-        "network",
-        //"power-profies-daemon",
         "backlight",
+        "power-profiles-daemon",
         "battery",
-        "custom/power",
+        //"custom/power",
+        "network",
         "idle_inhibitor"
     ]
 }
