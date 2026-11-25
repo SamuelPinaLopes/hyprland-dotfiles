@@ -1,0 +1,35 @@
+## workspace
+Selector
+	
+
+Meaning
+
+.active
+	
+
+Currently active workspace
+
+.empty
+	
+
+Workspace without windows
+
+.visible
+	
+
+Workspace visible on a monitor
+
+.urgent
+	
+
+Workspace requesting attention
+
+.persistent
+	
+
+Persistent workspace
+
+.workspace-hover
+	
+
+Mouse hovering over button
