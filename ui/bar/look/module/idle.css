@@ -1,8 +1,10 @@
 #idle_inhibitor {
-    background-color: #2d3436;
+    background-color: #5e503f;
+    padding: 0;
+    margin: 0;
 }
 
 #idle_inhibitor.activated {
-    background-color: #ecf0f1;
-    color: #2d3436;
+    background-color: #a9927d;
+    color: #f2f4f3;
 }

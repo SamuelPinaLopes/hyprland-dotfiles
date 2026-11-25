@@ -1,8 +1,18 @@
 * {
     /* `otf-font-awesome` is required to be installed for icons */
-    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif, "SF Pro Display", Inter;
     font-size: 13px;
 }
+/*
+ * fonts/icons:
+ *
+ * font awesome
+ * material design icons
+ * phosphor icons
+ * material symbols
+ * bootstrap icons
+ *
+ */
 
 #clock,
 #battery,

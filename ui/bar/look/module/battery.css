@@ -1,39 +1,118 @@
 #battery {
-    background-color: #ffffff;
-    color: #000000;
+    background-color: #5e503f;
+    color: #0a0908;
+
+    font-size: 19px;
+
+    margin: 0;
+    padding: 0;
+
+    padding-right: 16px;
+    padding-left: 9px;
+
+    margin-top: 7px;
+    margin-bottom: 7px;
+    
+    border: solid;
+    border-color: rgba(242,244,243, 0.6);
+    border-radius: 11px;
+    border-width: 3px;
 }
 
-#battery.charging, #battery.plugged {
-    color: #ffffff;
-    background-color: #26A65B;
+
+#battery.good {
+    color: #0a0908;
 }
 
+#battery.warning {
+    color: #f2f4f3;
+}
+
+#battery.critical {
+    color: #49111c;
+}
+
+
+#battery.charging,
+#battery.plugged {
+    color: #30882E;
+    background-color: #5e503f;
+}
 #battery.critical:not(.charging) {
-    background-color: #f53c3c;
-    color: #ffffff;
+    background-color: #0a0908;
+    color: #49111c;
     animation-name: blink;
-    animation-duration: 0.5s;
+    animation-duration: 0.7s;
     animation-timing-function: steps(12);
     animation-iteration-count: infinite;
     animation-direction: alternate;
 }
 
-#power-profiles-daemon {
+
+#battery:hover {
+    background-color: #a9927d;
+
+    border: solid;
+    border-color: rgba(242,244,243, 2);
+    border-radius: 11px;
+    border-width: 4px;
+
     padding-right: 15px;
+    padding-left: 8px;
+
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+#power-profiles-daemon {
+    padding: 0;
+    margin: 0;
+
+    margin-top: 6px;
+    margin-bottom: 6px;
+    margin-right: 3px;
+    margin-left: 0;
+
+    font-size: 19px;
+
+    border: solid;
+    border-color: rgba(242,244,243, 0.6);
+    border-radius: 11px;
+    border-width: 3px;
 }
 
 #power-profiles-daemon.performance {
-    background-color: #f53c3c;
-    color: #ffffff;
+    background-color: #5e503f;
+    color: #0a0908;
+
+    padding-right: 11px;
+    padding-left: 11px;
 }
 
 #power-profiles-daemon.balanced {
-    background-color: #2980b9;
-    color: #ffffff;
+    background-color: #5e503f;
+    color: #f2f4f3;
+    
+    padding-right: 16px;
+    padding-left: 6px;
 }
 
 #power-profiles-daemon.power-saver {
-    background-color: #2ecc71;
-    color: #000000;
+    background-color: #5e503f;
+    color: #30882E;
+
+    padding-right: 14px;
+    padding-left: 8px;
 }
 
+#power-profiles-daemon:hover {
+    border: solid;
+    border-color: rgba(242,244,243, 2);
+    border-width: 4px;
+    background-color: #a9927d;
+
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-right: 2px;
+    margin-left: -1px;
+}
