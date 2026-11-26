@@ -1,7 +1,6 @@
-/*
- * color palette
- * [black "#0a0908", red "#49111c", white "#f2f4f3", brown white "#a9927d", dark brown "#5e503f"]  green #30882E
- * */
+/* color palette
+ * [black "#0a0908", red "#49111c", white "#f2f4f3", brown white "#a9927d", dark brown "#5e503f"] green #30882E
+ */
 @import "../module/general.css";
 @import "../module/animation.css";
 @import "../module/audio.css";
@@ -20,17 +19,8 @@
 @import "../module/workspace.css";
 @import "../module/backlight.css";
 
-
-/* If workspaces is the leftmost module, omit left margin */
-/*.modules-left > widget:first-child > #workspaces {
-    margin-left: 5px;
-}
-.modules-left > widget:last-child > #workspaces {
-    margin-right: 5px;
-}
-*/
-
-/* If workspaces is the rightmost module, omit right margin
+/* 
+If workspaces is the rightmost module, omit right margin
 .modules-right > widget:last-child > #workspaces {
     margin-right: 5px;
 }
@@ -38,25 +28,20 @@
 
 window#waybar {
     background-color: transparent;
-    /*
-    background-color: rgba(43, 48, 59, 0.5);
-    border-bottom: 3px solid rgba(100, 114, 125, 0.5);
-    color: #ffffff;
-    transition-property: background-color;
-    transition-duration: .5s;
-     */
+    margin: 0;
+    padding: 0;
 }
 
 window#waybar > box {
-    margin-top: 5px;
-    margin-left: 12px;
-    margin-right: 12px;
-    margin-bottom: 5px;
+    margin: 5px 12px;
+    
+    padding: 0;
+    
+    border: solid;
+    border-radius: 22px;
 
-    border-radius: 18px;
-    background-color: #49111c;/*rgba(30, 30, 46, 0.9);*/
-}
+    background-color: #49111c;
 
-window#waybar.hidden {
-    opacity: 0.2;
+    transition: background-color 800ms linear; 
+    transition: border-radius 600ms ease;
 }
