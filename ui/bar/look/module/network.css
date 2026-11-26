@@ -20,4 +20,11 @@
 
 #network:hover {
     background-color: #a9927d;
+    
+    margin: 6px -1px;
+    
+    border-color: rgba(242,244,243, 2);
+    border-width: 4px;
+
+    /*padding: 0 12px;*/
 }

@@ -2,6 +2,7 @@
     background-color: #5e503f;
     font-family: "Inter";
     font-size: 18px;
+    color: #f2f4f3;
     
     margin: 8px 0;
     
@@ -23,4 +24,9 @@
 #idle_inhibitor:hover {
     background-color: #a9927d;
     color: #f2f4f3;
+    
+    margin: 7px -1px;
+    
+    border-width: 4px;
+    border-color: rgba(242,244,243, 2);
 }
