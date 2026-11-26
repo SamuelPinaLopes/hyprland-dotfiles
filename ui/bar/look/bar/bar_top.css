@@ -30,7 +30,7 @@ window#waybar {
     padding: 0;
 }
 window#waybar > box {
-    margin: 5px 12px;
+    margin: 5px 0;
     
     padding: 0;
     
@@ -41,4 +41,22 @@ window#waybar > box {
 
     transition: background-color 800ms linear; 
     transition: border-radius 600ms ease;
+}
+.module {
+    padding: 0 5px;
+    margin: 0;
+}
+.modules-left {
+    margin: 0;
+    margin-left: 5px;
+    padding: 0;
+}
+.modules-right {
+    margin: 0;
+    margin-right: 9px;
+    padding: 0;
+}
+.modules-center {
+    margin: 0 5px;
+    padding: 0;
 }
