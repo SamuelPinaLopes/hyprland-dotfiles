@@ -1,10 +1,26 @@
 #idle_inhibitor {
     background-color: #5e503f;
+    font-family: "Inter";
+    font-size: 18px;
+    
+    margin: 8px 0;
+    
     padding: 0;
-    margin: 0;
+    padding-right: 7px;
+    padding-left: 9px;
+
+    border: solid;
+    border-width: 3px;
+    border-color: rgba(242,244,243, 0.6);
+    border-radius: 15px;
 }
 
 #idle_inhibitor.activated {
+    background-color: #a9927d;
+    color: #f2f4f3;
+}
+
+#idle_inhibitor:hover {
     background-color: #a9927d;
     color: #f2f4f3;
 }
