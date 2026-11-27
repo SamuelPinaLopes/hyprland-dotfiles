@@ -1,30 +1,24 @@
 * {
     margin:  4px;
 }
-
-window#waybar.firefox > box {
-    margin-top: 5px;
-    margin-left: 12px;
-    margin-right: 12px;
-    margin-bottom: 5px;
-
-    border-radius: 12px;
-    background-color: #49111c;
-}
-
 window#waybar.kitty > box {
     background-color: #0a0908;
-    border-radius: 28px;
-
+    border-radius: 13px;
 }
-
+/*window#waybar.dev.zed.Zed > box { 
+    background-color: #869D7A;
+    border-radius: 13px;
+}*/
+window#waybar.vlc > box {
+    background-color: #972D07;
+    border-radius: 15px;
+}
 window#waybar.zen > box {}
-
-window#waybar.brave-browser > box {
-    background-color: #f2f4f3;
-    border-radius: 16px;
+window#waybar.firefox > box {
+    background-color: #49111c;
+    border-radius: 28px;
 }
-
-window#waybar.dev.zed.Zed > box {}
-
-window#waybar.firefox > box {}
+window#waybar.brave-browser > box {
+    background-color: rgba(242,244,243, 0.7);
+    border-radius: 28px;
+}
