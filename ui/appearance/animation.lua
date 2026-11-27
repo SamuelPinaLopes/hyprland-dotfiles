@@ -51,12 +51,11 @@ hl.animation({ leaf = "windowsMove", enabled = true, speed = 0.40,  spring = "ki
 
 
 
-
 -- switch workspace animation
 -- possible styles for workspace: slide, slidevert, fade, slidefade, slidefadevert
-hl.animation({ leaf = "workspaces",    enabled = true,  speed = 1,  bezier = "almostLinear",    style = "slide" })
+hl.animation({ leaf = "workspaces",    enabled = true,  speed = 1,  bezier = "almostLinear",    style = "slidefadevert" })
 hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 4.44, spring = "bounceIt",      style = "slide" })
-hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 1.02, spring = "kick",          style = "slidevert"})
+hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 1.02, spring = "kick",          style = "slide"})
 -- special workspaces
 hl.animation({ leaf = "specialWorkspace",       enabled = true, speed = 1, spring = "easy",     style = "fade"})
 hl.animation({ leaf = "specialWorkspaceIn",     enabled = true, speed = 1, spring = "punch",    style = "fade"})
