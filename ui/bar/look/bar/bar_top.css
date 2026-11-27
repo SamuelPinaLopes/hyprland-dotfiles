@@ -37,7 +37,7 @@ window#waybar > box {
     border: solid;
     border-radius: 22px;
 
-    background-color: #49111c;
+    background-color: rgba(73,17,28, 0.9);
 
     transition: background-color 800ms linear; 
     transition: border-radius 600ms ease;
