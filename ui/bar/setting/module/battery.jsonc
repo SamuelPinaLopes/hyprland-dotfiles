@@ -6,23 +6,31 @@
             "critical": 15
         },
         "format": "{capacity}% {icon}",
-        //"format-full": "{capacity}% {icon}",
+        "format-full": "{capacity}% {icon}",
         "format-charging": "{capacity}% ",
         "format-plugged": "{capacity}% ",
         //"format-alt": "{time} {icon}",
-        // "format-good": "", // An empty format will hide the module
-        "format-icons": ["", "", "", "", ""]
+        //"format-good": "", // An empty format will hide the module
+        "format-icons": [
+            "", "", "", "", ""
+            //"default": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+            //"charging": ["󰢟", "󰢜", "󰂆", "󰂇", "󰂈", "󰢝", "󰂉", "󰢞", "󰂊", "󰂋", "󰂅"]
+        ],
+        "interval": 5,
+        "min-length": 6,
+        "justify": "center" // available options: right, left and center
+        
     },
     
     "power-profiles-daemon": {
-      "format": "{icon}",
-      "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
-      "tooltip": true,
-      "format-icons": {
-        "default": "",
-        "performance": "",
-        "balanced": "",
-        "power-saver": ""
-      }
+        "format": "{icon}",
+        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+        "tooltip": true,
+        "format-icons": {
+            "default": "",
+            "performance": "",
+            "balanced": "",
+            "power-saver": ""
+        }
     }
 }
