@@ -30,7 +30,7 @@
 
 #battery.charging,
 #battery.plugged {
-    color: #30882E;
+    color: rgba(242,244,243, 2);
     background-color: #5e503f;
 }
 #battery.critical:not(.charging) {
