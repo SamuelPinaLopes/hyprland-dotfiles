@@ -46,7 +46,7 @@ hl.animation({ leaf = "fadeSwitch",     enabled = true, speed = 1, spring = "agr
 -- possible styls for windows: styles: slide, popin, gnomed
 hl.animation({ leaf = "windows",     enabled = true, speed = 1,     spring = "agressiveKick",   style = "popin" })  -- global fallback template
 hl.animation({ leaf = "windowsIn",   enabled = true, speed = 0.30,  spring = "comeHere",        style = "popin" })  -- open window
-hl.animation({ leaf = "windowsOut",  enabled = true, speed = 0.64,  spring = "kick",            style = "popin" })  -- close window
+hl.animation({ leaf = "windowsOut",  enabled = true, speed = 0.64,  spring = "kick",            style = "slide" })  -- close window
 hl.animation({ leaf = "windowsMove", enabled = true, speed = 0.40,  spring = "kick",            style = "slide" })  -- everything in between, moving, dragging, resizing
 
 
