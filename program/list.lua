@@ -10,6 +10,7 @@ return {
     brave           = "brave",
     firefox         = "firefox",
     menu            = "wofi",
+    zed             = "zed",
 
 }
 
