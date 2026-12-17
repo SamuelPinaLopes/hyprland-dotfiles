@@ -5,3 +5,4 @@ note-*.md
 notes-*.md
 add.md
 assets/font/SF_macOS/SF*.dmg
+token.env
