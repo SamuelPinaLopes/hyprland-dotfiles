@@ -8,16 +8,8 @@ hl.bind(ky.key.alt .. " + W", hl.dsp.window.close())
 -- local closeWindowBind =
 -- closeWindowBind:set_enabled(false)
 
--- move window submap
-hl.bind(ky.key.alt .. "+" .. ky.key.a, hl.dsp.submap("moveWindow"))
-hl.bind(ky.key.alt .. "+" .. ky.key.f, hl.dsp.submap("moveToWorkspace"))
-hl.bind(ky.key.alt .. "+" .. ky.key.z, hl.dsp.submap("moveToMonitor"))
-
--- resize windows
-hl.bind(ky.key.alt .. "+" .. ky.key.d, hl.dsp.submap("resizeWindow"))
-
--- windows focus
-hl.bind(ky.key.alt .. "+" .. ky.key.s, hl.dsp.submap("moveFocus"))
+-- window submap
+hl.bind(ky.key.alt .. "+" .. ky.key.a, hl.dsp.submap("windowAction"))
 
 -- mouse
 -- Drag windows: mouse
