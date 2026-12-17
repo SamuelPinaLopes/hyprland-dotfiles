@@ -34,11 +34,11 @@ hl.define_submap(
         
         -- (move to monitor) moves window and focus to anothe monitor
         for index = 1, 9, 1 do
-            hl.bind(tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = true}))
+            hl.bind(ky.key.ctrl .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = true}))
         end
             -- only moves the window and keeps focus on current monitor
         for index = 1, 9, 1 do
-            hl.bind(ky.key.alt .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
+            hl.bind(ky.key.ctrl .. "+" .. ky.key.shift .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
         end
 
 
