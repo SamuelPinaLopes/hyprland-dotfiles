@@ -1,0 +1,47 @@
+#pulseaudio {
+    background-color: #5e503f;
+    
+    color: #f2f4f3;
+    font-size: 19px;
+    font-weight: 500;
+
+    padding: 0;
+
+    margin: 10px 0;
+
+    padding-top: 1px;
+    padding-right: 14px;
+    padding-left: 11px;
+    
+    border: solid;
+    border-color: rgba(242,244,243, 0.6);
+    border-radius: 12px;
+    border-width: 3px;
+}
+
+#pulseaudio:hover {
+    background-color: #a9927d;
+
+    margin-top: 5px;
+    margin-bottom: 5px;
+
+    padding-right: 13px;
+    padding-left: 10px;
+    
+    border-color: rgba(242,244,243, 2);
+    border-width: 4px;
+}
+
+#pulseaudio.muted {
+    background-color: #a9927d;
+    color: #49111c;
+}
+
+#wireplumber {
+    background-color: #2a5c45;
+    color: #000000;
+}
+
+#wireplumber.muted {
+    background-color: #2a5c45;
+}

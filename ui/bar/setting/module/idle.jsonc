@@ -1,0 +1,9 @@
+{
+    "idle_inhibitor": {
+        "format": "{icon}  Stay Awake", // idle inhibitor
+        "format-icons": {
+            "activated": "",
+            "deactivated": ""
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    //                          included files
+    "include": [
+        "~/hypr/ui/bar/setting/module/idle.jsonc",
+        "~/hypr/ui/bar/setting/module/clock.jsonc",
+        "~/hypr/ui/bar/setting/module/audio.jsonc",
+        "~/hypr/ui/bar/setting/module/network.jsonc",
+        "~/hypr/ui/bar/setting/module/backlight.jsonc",
+        "~/hypr/ui/bar/setting/module/battery.jsonc",
+        "~/hypr/ui/bar/setting/module/keyboard.jsonc",
+        "~/hypr/ui/bar/setting/module/custom.jsonc",
+        "~/hypr/ui/bar/setting/module/hyprland.jsonc"
+    ],
+
+
+    "layer": "top",     // waybar at top layer or bottom with bottom as value
+    "output": "eDP-1",  // which display should waybar show this bar
+    "position": "top",  // waybar position (top|bottom|left|right)
+    "height": 70,   // waybar height (to be removed for auto height)
+    "width": 1560, // waybar width - originally 1120
+    "spacing": 5, // gaps between modules (5px)
+    //"mode": ,
+    "reload_style_on_change": true,
+    //"on-sigusr1": toggle,
+    //"on-sigusr2": reload,
+    
+
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/submap",
+        //"custom/media",
+        "hyprland/window",
+        "keyboard-state"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "pulseaudio",
+        "backlight",
+        "power-profiles-daemon",
+        "battery",
+        //"custom/power",
+        "network",
+        "idle_inhibitor"
+    ]
+}

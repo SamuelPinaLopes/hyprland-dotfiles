@@ -11,11 +11,6 @@ Things will change, configurations will evolve, and not everything will be perfe
 Feel free to explore, take inspiration, or use anything you find useful.
 
 ---
-## What's Inside
-- **Hyprland** - configuration
-- **Application** - and desktop environment settings
-- **Customizations** - and personal tweaks
-- **Changes** - and improvements made over time
 
 ## Disclaimer
 
