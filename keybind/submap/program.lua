@@ -2,6 +2,8 @@ local ky        = require("keybind.keys")
 local dev       = require("device.list")
 local program   = require("program.list")
 
+hl.bind(ky.key.alt .. "+" .. ky.key.s, hl.dsp.submap("program"))
+
 hl.define_submap(
     "program",
     function()

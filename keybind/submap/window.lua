@@ -1,5 +1,7 @@
-local ky = require("keybind.keys")
-local dev= require("device.list")
+local ky    = require("keybind.keys")
+local dev   = require("device.list")
+
+hl.bind(ky.key.alt .. "+" .. ky.key.a, hl.dsp.submap("windowAction"))
 
 hl.define_submap(
     "windowAction",
