@@ -1,7 +1,7 @@
 local ky        = require("keybind.keys")
 local program   = require("program.list")
 
--- programs
+-- open programs
 hl.bind(ky.key.alt .. "+" .. ky.key.s, hl.dsp.submap("program"))
 
 -- menu
