@@ -1,7 +1,7 @@
 local ky        = require("keybind.keys")
 local config    = require("program.configuration")
 
-hl.bind(ky.key.)
+hl.bind(ky.key.alt .. "+" .. ky.key.f, hl.dsp.submap("system"))
 
 hl.define_submap(
     "system",
