@@ -7,7 +7,7 @@ hl.define_submap(
     "system",
     function()
         -- lock screen
-        hl.bind(ky.key.l, hl.dsp.exec_cmd("hyprlock --config " .. config.hyprlockconfig))
+        hl.bind(ky.key.l, hl.dsp.exec_cmd("hyprlock --config " .. config.hyprlockConfig))
 
         -- logout
         hl.bind(ky.key.o, hl.dsp.exit()) -- logical bind
