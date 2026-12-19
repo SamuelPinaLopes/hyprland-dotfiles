@@ -10,13 +10,6 @@ Things will change, configurations will evolve, and not everything will be perfe
 
 Feel free to explore, take inspiration, or use anything you find useful.
 
----
-## What's Inside
-- **Hyprland** - configuration
-- **Application** - and desktop environment settings
-- **Customizations** - and personal tweaks
-- **Changes** - and improvements made over time
-
 ## Disclaimer
 
 These configurations are tailored to my personal setup and preferences. You may need to adjust paths, dependencies, keybindings, or other settings to make them work on your system.

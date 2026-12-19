@@ -1,0 +1,9 @@
+Both properties accept 1 to 4 values in clockwise order (top, right, bottom, left):
+
+    padding: 8px; — 8px on all four sides.
+
+    padding: 4px 12px; — 4px top/bottom, 12px left/right.
+
+    padding: 4px 10px 6px 10px; — 4px top, 10px right, 6px bottom, 10px left.
+
+    You can also target single sides with padding-left, margin-top, margin-right, and so on.

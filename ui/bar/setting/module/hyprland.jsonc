@@ -1,0 +1,55 @@
+{
+    "hyprland/workspaces": {
+        //"disable-scroll": true,
+        //"all-outputs": true,
+        //"warp-on-scroll": false
+        "format": "{icon} ", // name, id, icon, windows
+        "tooltip": true,
+
+        "format-icons": {
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "default": ""
+        },
+
+        "persistent-workspaces": {
+            "*": [1, 2, 3, 4],  // 5 workspaces by default on every monitor
+            "HDMI-A-1": [1, 2]  // but only two in HDMI-A-1
+        },
+
+        "tooltips": {
+            "1": "First",
+            "2": "Second",
+            "3": "Third",
+            "4": "Fourth"
+        }
+    },
+
+    "hyprland/submap": {
+        "format": "<span style=\"italic\">{}</span>"
+    },
+
+    "hyprland/scratchpad": {
+        "format": "{icon} {count}",
+        "show-empty": false,
+        "format-icons": ["", ""],
+        "tooltip": true,
+        "tooltip-format": "{app}: {title}"
+    },
+
+    "hyprland/window": {
+        "format": "{initialTitle}", // class initialTitle title initialClass
+        "max-length": 25,
+        "icon-size": 24,
+        "separate-outputs": true,
+        "expand": true,
+        "rewrite": {
+            "(.*) — Mozilla Firefox": "󰈹 $1",
+            "(.*) - Visual Studio Code": "󰨞 $1",
+            "(.*) - fish": " [$1]"
+        },
+        "fallback": "Window"
+    }
+}

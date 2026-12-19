@@ -1,0 +1,40 @@
+## button
+Selector
+	
+
+Meaning
+
+button
+	
+
+All buttons
+
+button label
+	
+
+Labels inside buttons
+
+button:first-child
+	
+
+First button
+
+button:last-child
+	
+
+Last button
+
+button:nth-child(2)
+	
+
+Second button
+
+button:hover
+	
+
+Button under mouse
+
+button.active
+	
+
+Active workspace
