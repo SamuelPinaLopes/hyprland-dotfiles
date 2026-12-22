@@ -19,5 +19,6 @@ hl.on(
         hl.exec_cmd("hypridle --config " .. config.hypridleConfig)
         hl.exec_cmd("hyprpaper --config " .. config.hyprpaperConfig)
         hl.exec_cmd("waybar --config " .. config.waybar.config .. " --style " .. config.waybar.style)
+        hl.exec_cmd("$HOME/hypr/ui/bar/setting/waybarAutoHide &")
     end
 )
