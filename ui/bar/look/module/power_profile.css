@@ -1,33 +1,30 @@
 #power-profiles-daemon {
-    padding: 0;
-    margin: 0;
+    margin: 6px;
+    padding: 0 8px;
 
-    margin: 10px 0;
-    
-    font-size: 19px;
+    color: @white;
+
+    background-color: @silverblack;
 
     border: solid;
-    border-color: rgba(242,244,243, 0.6);
-    border-radius: 11px;
-    border-width: 3px;
+    border-color: @white; 
+    border-radius: 7px;
+    border-width: 2px;
 }
 
 #power-profiles-daemon.performance {
-    background-color: #5e503f;
-    color: #0a0908;
+    color: @red;
 
     padding-right: 12px;
     padding-left: 10px;
 }
 #power-profiles-daemon.balanced {
-    background-color: #5e503f;
-    color: #f2f4f3;
+    color: @white;
     
     padding-right: 16px;
     padding-left: 6px;
 }
 #power-profiles-daemon.power-saver {
-    background-color: #5e503f;
     color: #30882E;
 
     padding-right: 14px;
@@ -35,10 +32,4 @@
 }
 
 #power-profiles-daemon:hover {
-    border: solid;
-    border-color: rgba(242,244,243, 2);
-    border-width: 4px;
-    background-color: #a9927d;
-
-    margin: 5px -1px;
 }

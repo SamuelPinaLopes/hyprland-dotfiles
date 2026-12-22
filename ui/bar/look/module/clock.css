@@ -1,32 +1,27 @@
 #clock {
-    /*background-color: #64727D;*/
-    background-color: #5e503f; /* rgba(20, 20, 20, 0.3) */
+    margin: 5px;
+    padding: 0 7px;
+    padding-top: 1px;
 
     font-family: "SF Pro Display";
     font-weight: 900;
-    font-size: 22px;
+    font-size: 14px;
     letter-spacing: 4px;
     
-    color: #f2f4f3;
+    color: @white; 
 
     border: solid;
-    border-color: rgba(242,244,243, 0.6);
-    border-radius: 15px;
-    border-width: 3px;
+    border-color: @white;
+    border-radius: 7px;
+    border-width: 2px;
 
-    padding: 0px 10px;
-
-    margin: 10px 5px;
+    background-color: @silverblack;
 }
 
 #clock:hover {
     border: solid;
-    border-color: rgba(242,244,243, 2);
-    border-width: 4px;
-    background-color: #a9927d;
+    border-color: @white;
+    border-width: 2px;
+    border-radius: 7px;
+    background-color: @grey;
 }
-
-/*
-Notes:
-border-style Solid, dashed, dotted
-*/
