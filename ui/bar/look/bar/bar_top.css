@@ -1,62 +1,48 @@
-/* color palette
- * [black "#0a0908", red "#49111c", white "#f2f4f3", brown white "#a9927d", dark brown "#5e503f"]
- * green #30882E
- */
-@import "../module/general.css";
-@import "../module/animation.css";
-@import "../module/audio.css";
-@import "../module/battery.css";
-@import "../module/clock.css";
-@import "../module/custom.css";
-@import "../module/idle.css";
-@import "../module/keyboard.css";
-@import "../module/language.css";
-@import "../module/network.css";
-@import "../module/privacy.css";
-@import "../module/scratchpad.css";
-@import "../module/submap.css";
-@import "../module/tray.css";
-@import "../module/window.css";
+/*              Colors              */
+@import "../color/gothic_romance.css";
+@import "../color/silver_lining.css";
+@import "../color/monochrome_chic.css";
+/*              Modules             */
 @import "../module/workspace.css";
+@import "../module/general.css";
+@import "../module/submap.css";
+@import "../module/clock.css";
+@import "../module/audio.css";
+@import "../module/window.css";
+@import "../module/battery.css";
 @import "../module/backlight.css";
 @import "../module/power_profile.css";
-/*If workspaces is the rightmost module, omit right margin
-.modules-right > widget:last-child > #workspaces {
-    margin-right: 5px;
-}*/
+@import "../module/network.css";
+@import "../module/idle.css";
+@import "../module/language.css";
+/*              waybar window       */
 window#waybar {
     background-color: transparent;
     margin: 0;
     padding: 0;
 }
 window#waybar > box {
-    margin: 5px 0;
-    
+    margin: 2px 1px 0;
     padding: 0;
     
     border: solid;
-    border-radius: 22px;
+    border-radius: 9px;
 
-    background-color: rgba(73,17,28, 0.9);
+    background-color: @silverdark;
 
     transition: background-color 800ms linear; 
     transition: border-radius 600ms ease;
 }
-.module {
-    padding: 0 5px;
+/*              Modules             */
+.modules-center {
     margin: 0;
+    padding: 0;
 }
 .modules-left {
     margin: 0;
-    margin-left: 5px;
-    padding: 0;
+    padding: 0 3px;
 }
 .modules-right {
     margin: 0;
-    margin-right: 9px;
-    padding: 0;
-}
-.modules-center {
-    margin: 0 5px;
-    padding: 0;
+    padding: 0 1px;
 }
