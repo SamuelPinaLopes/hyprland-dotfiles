@@ -1,8 +1,10 @@
 local list = {}
 
 list = {
-    waybarConfig    = " ~/.config/hypr/ui/bar/setting/bar/bar_top.jsonc",
-    waybarStyle     = " ~/.config/hypr/ui/bar/look/bar/bar_top.css",
+    waybar = {
+        config  = " ~/.config/hypr/ui/bar/setting/bar/bar_top.jsonc",
+        style   = " ~/.config/hypr/ui/bar/look/bar/bar_top.css"
+    },
     
     hyprlockConfig  = " ~/.config/hypr/ui/lock/hyprlock.conf",
     

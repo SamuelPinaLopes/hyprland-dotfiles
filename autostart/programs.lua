@@ -18,6 +18,6 @@ hl.on(
         hl.exec_cmd("input-remapper-control --command autoload")
         hl.exec_cmd("hypridle --config " .. config.hypridleConfig)
         hl.exec_cmd("hyprpaper --config " .. config.hyprpaperConfig)
-        hl.exec_cmd("waybar --config " .. config.waybarConfig .. " --style " .. config.waybarStyle) 
+        hl.exec_cmd("waybar --config " .. config.waybar.config .. " --style " .. config.waybar.style)
     end
 )

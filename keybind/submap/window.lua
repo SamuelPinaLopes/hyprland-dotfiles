@@ -43,23 +43,8 @@ hl.define_submap(
             hl.bind(ky.key.ctrl .. "+" .. ky.key.shift .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
         end
 
-
         -- restore to normal behaviour
-        hl.bind(ky.key.esc, hl.dsp.submap("reset")) -- came back to normal behavior
-        hl.bind("catchall", hl.dsp.submap("reset")) -- came back to normal if any UNKNOWN key is pressed
+        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind("catchall", hl.dsp.submap("reset"))
     end
 )
-
--- Notes:
--- follow? meaning:
--- follow = false: Sends the window to the target workspace in the background, while you stay on your current workspace.
--- follow = true: Sends the window to the target workspace and immediately switches your view and focus to that workspace.
-
--- move windows to another workspace
--- move({ window?, workspace, follow? })
-
--- move windows to another monitor
--- move({ window?, monitor, follow? })	
-
--- change focus
--- direction/moitor/workspace/window/urgent_or_last, on_current_monitor/last

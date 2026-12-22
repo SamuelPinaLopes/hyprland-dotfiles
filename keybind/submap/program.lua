@@ -1,5 +1,4 @@
 local ky        = require("keybind.keys")
-local dev       = require("device.list")
 local program   = require("program.list")
 
 hl.bind(ky.key.alt .. "+" .. ky.key.s, hl.dsp.submap("program"))
@@ -34,7 +33,7 @@ hl.define_submap(
         -- zed code editor
         hl.bind(ky.key.shift .. "+" .. ky.key.z, hl.dsp.exec_cmd(autoclose(program.zed)))
 
-        -- restore to ormal behaviour
+        -- restore to normal behaviour
         hl.bind(ky.key.esc, hl.dsp.submap("reset"))
         hl.bind("catchall", hl.dsp.submap("reset"))
         hl.bind(ky.key.alt .. "+" .. ky.key.w, hl.dsp.submap("reset"))
