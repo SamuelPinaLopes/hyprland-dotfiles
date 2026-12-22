@@ -1,57 +1,42 @@
-/*                      workspaces                      */
 #workspaces {
-    margin: 0;
+    margin:  4px;
     padding: 0;
+
+    border: none;
 }
-/*                      button                           */
 #workspaces button {
-    background-color: #5e503f;
-    color: rgba(242,244,243, 1);
+    margin: 0;
+    padding: 0 4px;
 
-    border: solid;
-    border-color: rgba(242,244,243, 0.6);
-    border-radius: 14px;
-    border-width: 3px;
-
-    margin: 10px 6px;
-
-    padding: 0;
+    border: none;
 }
-/*                  button content/label                */
+
 #workspaces button:nth-child(2) label {
-    padding: 0 1px;
+    padding-left: 1px;
 }
 #workspaces button:nth-child(3) label {
-    font-size: 16px;
-
-    margin-top: 0;
-    margin-bottom: 0;
-    margin-left: 4px;
-    margin-right: -1px;
-
-    padding: 0 2px;
+    padding-left: 4px;
 }
 #workspaces button:nth-child(4) label {
-    margin-left: 2px;
-    margin-right: -5px;
-    padding: 0 4px;
+    padding-left: 6px;
 }
-/*                      hover                           */
 #workspaces button:hover {
-    background: #a9927d;
-
-    transition: none;
-
-    border: solid rgba(242,244,243, 2);
-    border-width: 4px;
-    margin: 5px;
+    padding: 0 4px;
+    
+    border-color: @silverwhite;
+    border-radius: 0;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: 2px solid;
 }
-/*                  currently activeted                 */
 #workspaces button.active {
-    border: solid;
-    border-color: rgba(242,244,243, 2);
-    border-radius: 21px;
-    border-width: 3px;
+    padding: 0 4px;
 
-    margin: 11px 6px;
+    border-color: @cyan;
+    border-radius: 0;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: 2px solid;
 }

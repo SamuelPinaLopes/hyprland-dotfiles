@@ -1,29 +1,18 @@
 #backlight {
-    background-color: #5e503f;
-    color: #f2f4f3;
+    margin: 6px;
+    padding: 0 8px;
 
-    font-size: 19px;
-    font-weight: 600;
+    background-color: @silverblack;
+    color: @white;
 
-    margin: 0;
-    padding: 0;
-
-    margin: 10px 0;
-
-    padding-right: 12px;
-    padding-left: 12px;
+    font-family: InterDisplay-ExtraBold;
+    font-weight: 800;
 
     border: solid;
-    border-color: rgba(242,244,243, 0.6);
-    border-radius: 15px;
-    border-width: 3px;
+    border-color: @white;
+    border-radius: 7px;
+    border-width: 2px;
 }
 
 #backlight:hover {
-    background-color: #a9927d;
-
-    margin: 5px -1px;
-
-    border-color: rgba(242,244,243, 2);
-    border-width: 4px;
 }
