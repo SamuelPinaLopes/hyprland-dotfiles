@@ -14,13 +14,13 @@ hl.define_submap(
         hl.bind(ky.key.d, hl.dsp.exec_cmd(closeSubmap("systemctl suspend")))
  
         -- logout
-        hl.bind(ky.key.s, hl.dsp.exit()) -- easy bind
+        hl.bind(ky.key.s, hl.dsp.exec_cmd(closeSubmap("hyprshutdown")))
               
         -- reboot
-        hl.bind(ky.key.r, hl.dsp.exec_cmd(closeSubmap("systemctl reboot")))
+        hl.bind(ky.key.a, hl.dsp.exec_cmd(closeSubmap('hyprshutdown --post-cmd "systemctl reboot"')))
         
         -- power off
-        hl.bind(ky.key.t, hl.dsp.exec_cmd(closeSubmap("systemctl poweroff")))
+        hl.bind(ky.key.t, hl.dsp.exec_cmd(closeSubmap('hyprshutdown --post-cmd "systemctl poweroff"')))
         
         -- hibernate
         hl.bind(ky.key.g, hl.dsp.exec_cmd(closeSubmap("systemctl hibernate")))
@@ -31,10 +31,3 @@ hl.define_submap(
     
     end
 )
--- possible actions list:
--- Lock screen
--- Suspend
--- Hibernate
--- Reboot
--- Power off
--- Logout
