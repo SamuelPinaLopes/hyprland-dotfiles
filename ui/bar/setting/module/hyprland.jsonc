@@ -11,12 +11,12 @@
             "2": "",
             "3": "",
             "4": "",
-            "default": ""
+            "default": "+"
         },
 
         "persistent-workspaces": {
             "*": [1, 2, 3, 4],  // 5 workspaces by default on every monitor
-            "HDMI-A-1": [1, 2]  // but only two in HDMI-A-1
+            "HDMI-A-1": [1, 2, 3, 4]  // but only two in HDMI-A-1
         },
 
         "tooltips": {
@@ -28,7 +28,15 @@
     },
 
     "hyprland/submap": {
-        "format": "<span style=\"italic\">{}</span>"
+        "format": "{submap}",
+        "min-length": 5,
+        "always-on": true,
+        "justify": "center",
+        "icons": {
+            "windowActions": "w",
+            "program": "p",
+            "default": "d"
+        }
     },
 
     "hyprland/scratchpad": {
@@ -41,15 +49,24 @@
 
     "hyprland/window": {
         "format": "{initialTitle}", // class initialTitle title initialClass
-        "max-length": 25,
+        "min-length": 16,
         "icon-size": 24,
         "separate-outputs": true,
         "expand": true,
         "rewrite": {
             "(.*) — Mozilla Firefox": "󰈹 $1",
             "(.*) - Visual Studio Code": "󰨞 $1",
-            "(.*) - fish": " [$1]"
+            "kitty": " "
         },
         "fallback": "Window"
+    },
+
+    "hyprland/language": {
+        //"format": "KB {variant} -- {short} lang", 
+        "format": "{}",
+        "format-en": "US",
+        "format-pt": "BR",
+        "tooltip": true,
+        "tooltip-format-en": "{long}"
     }
 }
