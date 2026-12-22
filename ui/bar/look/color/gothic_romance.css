@@ -1,0 +1,14 @@
+@define-color blackrgb rgb(10, 9, 8);
+@define-color black #0A0908;
+
+@define-color redrgb rgb(73, 17, 28);
+@define-color red #49111C;
+
+@define-color whitergb rgb(242, 244, 243);
+@define-color white #F2F4F3;
+
+@define-color whitebrownrgb rgb(169, 146, 125);
+@define-color whitebrown #A9927D;
+
+@define-color brownrgb rgb(94, 80, 63);
+@define-color brown #5E503F;
