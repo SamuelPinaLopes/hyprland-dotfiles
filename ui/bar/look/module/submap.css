@@ -1,0 +1,20 @@
+#submap {
+    margin: 6px 6px;
+    padding: 0 6px;
+    background-color: @silverblack;
+
+    border-style: solid;
+    border-width: 2px;
+    border-color: @white;
+    border-radius: 8px;
+
+    font-family: InterDisplay-ExtraBold;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 800;
+}
+
+#submap:hover {}
+
+#submap.empty {
+}

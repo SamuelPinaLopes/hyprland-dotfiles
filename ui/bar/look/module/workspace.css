@@ -1,0 +1,42 @@
+#workspaces {
+    margin:  4px;
+    padding: 0;
+
+    border: none;
+}
+#workspaces button {
+    margin: 0;
+    padding: 0 4px;
+
+    border: none;
+}
+
+#workspaces button:nth-child(2) label {
+    padding-left: 1px;
+}
+#workspaces button:nth-child(3) label {
+    padding-left: 4px;
+}
+#workspaces button:nth-child(4) label {
+    padding-left: 6px;
+}
+#workspaces button:hover {
+    padding: 0 4px;
+    
+    border-color: @silverwhite;
+    border-radius: 0;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: 2px solid;
+}
+#workspaces button.active {
+    padding: 0 4px;
+
+    border-color: @cyan;
+    border-radius: 0;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-bottom: 2px solid;
+}

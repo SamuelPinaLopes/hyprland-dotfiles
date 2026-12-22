@@ -1,0 +1,21 @@
+#network {
+    margin: 6px;
+    padding: 0 8px;
+
+    background-color: @silverblack;
+
+    color: @white;
+
+    border: solid;
+    border-color: @white;
+    border-width: 2px;
+    border-radius: 8px;
+}
+
+#network.disconnected {
+    background-color: @red;
+    color: @white;
+}
+
+#network:hover {
+}

@@ -1,0 +1,27 @@
+#clock {
+    margin: 5px;
+    padding: 0 7px;
+    padding-top: 1px;
+
+    font-family: "SF Pro Display";
+    font-weight: 900;
+    font-size: 14px;
+    letter-spacing: 4px;
+    
+    color: @white; 
+
+    border: solid;
+    border-color: @white;
+    border-radius: 7px;
+    border-width: 2px;
+
+    background-color: @silverblack;
+}
+
+#clock:hover {
+    border: solid;
+    border-color: @white;
+    border-width: 2px;
+    border-radius: 7px;
+    background-color: @grey;
+}

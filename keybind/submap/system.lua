@@ -1,28 +1,34 @@
 local ky        = require("keybind.keys")
-local dev       = require("device.list")
 local config    = require("program.configuration")
+
+hl.bind(ky.key.alt .. "+" .. ky.key.f, hl.dsp.submap("system"))
+
+local function restore(cmd)
+    return "hyprctl dispatch '" .. "hl.dsp.submap(" .. '"reset"' ..")' && " .. cmd
+end
 
 hl.define_submap(
     "system",
     function()
         -- lock screen
-        hl.bind(ky.key.L, hl.dsp.exec_cmd("hyprlock --config " .. config.hyprlockconfig))
+        hl.bind(ky.key.f, hl.dsp.exec_cmd(restore("hyprlock --config " .. config.hyprlockConfig)))
 
-        -- logout
-        hl.bind(ky.key.o, hl.dsp.exit())
-        
-        -- reboot
-        hl.bind(ky.key.r, hl.dsp.exec_cmd("systemctl reboot"))
-        
         -- suspend
-        hl.bind(ky.key.s, hl.dsp.exec_cmd("systemctl suspend"))
-
-        -- hibernate
-        hl.bind(ky.key.h, hl.dsp.exec_cmd("systemctl hibernate"))
-
+        hl.bind(ky.key.d, hl.dsp.exec_cmd(restore("systemctl suspend")))
+ 
+        -- logout
+        hl.bind(ky.key.s, hl.dsp.exit()) -- easy bind
+              
+        -- reboot
+        hl.bind(ky.key.r, hl.dsp.exec_cmd(restore("systemctl reboot")))
+        
         -- power off
-        hl.bind(ky.key.p, hl.dsp.exec_cmd("systemctl poweroff"))
+        hl.bind(ky.key.t, hl.dsp.exec_cmd(restore("systemctl poweroff")))
+        
+        -- hibernate
+        hl.bind(ky.key.g, hl.dsp.exec_cmd(restore("systemctl hibernate")))
 
+        -- exit submap
         hl.bind(ky.key.esc, hl.dsp.submap("reset"))
         hl.bind("catchall", hl.dsp.submap("reset"))
     

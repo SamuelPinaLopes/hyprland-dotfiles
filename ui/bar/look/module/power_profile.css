@@ -1,0 +1,35 @@
+#power-profiles-daemon {
+    margin: 6px;
+    padding: 0 8px;
+
+    color: @white;
+
+    background-color: @silverblack;
+
+    border: solid;
+    border-color: @white; 
+    border-radius: 7px;
+    border-width: 2px;
+}
+
+#power-profiles-daemon.performance {
+    color: @red;
+
+    padding-right: 12px;
+    padding-left: 10px;
+}
+#power-profiles-daemon.balanced {
+    color: @white;
+    
+    padding-right: 16px;
+    padding-left: 6px;
+}
+#power-profiles-daemon.power-saver {
+    color: #30882E;
+
+    padding-right: 14px;
+    padding-left: 8px;
+}
+
+#power-profiles-daemon:hover {
+}

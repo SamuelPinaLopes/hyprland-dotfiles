@@ -1,0 +1,39 @@
+{
+    "include": [
+        "~/hypr/ui/bar/setting/module/idle.jsonc",
+        "~/hypr/ui/bar/setting/module/clock.jsonc",
+        "~/hypr/ui/bar/setting/module/audio.jsonc",
+        "~/hypr/ui/bar/setting/module/network.jsonc",
+        "~/hypr/ui/bar/setting/module/backlight.jsonc",
+        "~/hypr/ui/bar/setting/module/battery.jsonc",
+        //"~/hypr/ui/bar/setting/module/keyboard.jsonc",
+        //"~/hypr/ui/bar/setting/module/custom.jsonc",
+        "~/hypr/ui/bar/setting/module/hyprland.jsonc"
+    ],
+
+    "layer": "top",
+    "output": "eDP-1",
+    "position": "top",
+    "height": 38,
+    "reload_style_on_change": true,
+    "on-sigusr1": "hide",
+    "on-sigusr2": "show",
+    
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/window",
+        "hyprland/submap",
+        "hyprland/language"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "pulseaudio",
+        "backlight",
+        "power-profiles-daemon",
+        "battery",
+        "network",
+        "idle_inhibitor"
+    ]
+}

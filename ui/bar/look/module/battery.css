@@ -1,0 +1,34 @@
+#battery {
+    margin: 6px;
+    padding: 0 7px;
+
+    background-color: @silverblack;
+    color: @white;
+
+    font-family: InterDisplay-ExtraBold;
+    font-weight: 600;
+
+    border: solid;
+    border-color: @white;
+    border-radius: 7px;
+    border-width: 2px;
+}
+
+#battery.good {
+    color: @silver3;
+}
+#battery.warning {
+    color: @greydark;
+}
+#battery.critical {
+    color: @red;
+}
+
+#battery.charging,
+#battery.plugged {
+}
+#battery.critical:not(.charging) {
+}
+
+#battery:hover {
+}

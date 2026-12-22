@@ -1,0 +1,48 @@
+/*              Colors              */
+@import "../color/gothic_romance.css";
+@import "../color/silver_lining.css";
+@import "../color/monochrome_chic.css";
+/*              Modules             */
+@import "../module/workspace.css";
+@import "../module/general.css";
+@import "../module/submap.css";
+@import "../module/clock.css";
+@import "../module/audio.css";
+@import "../module/window.css";
+@import "../module/battery.css";
+@import "../module/backlight.css";
+@import "../module/power_profile.css";
+@import "../module/network.css";
+@import "../module/idle.css";
+@import "../module/language.css";
+/*              waybar window       */
+window#waybar {
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+window#waybar > box {
+    margin: 2px 1px 0;
+    padding: 0;
+    
+    border: solid;
+    border-radius: 9px;
+
+    background-color: @silverdark;
+
+    transition: background-color 800ms linear; 
+    transition: border-radius 600ms ease;
+}
+/*              Modules             */
+.modules-center {
+    margin: 0;
+    padding: 0;
+}
+.modules-left {
+    margin: 0;
+    padding: 0 3px;
+}
+.modules-right {
+    margin: 0;
+    padding: 0 1px;
+}

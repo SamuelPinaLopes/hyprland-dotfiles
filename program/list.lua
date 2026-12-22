@@ -10,6 +10,9 @@ return {
     brave           = "brave",
     firefox         = "firefox",
     menu            = "wofi",
+    zed             = "zed",
+    localsend       = "localsend",
+    steam           = "flatpak run com.valvesoftware.Steam",
 
 }
 

@@ -1,0 +1,14 @@
+@define-color silverdarkrgb rgb(89, 89, 89);
+@define-color silverdark #595959;
+
+@define-color silver1rgb rgb(127, 127, 127);
+@define-color silver1 #7F7F7F;
+
+@define-color silver2rgb rgb(165, 165, 165);
+@define-color silver2 #A5A5A5;
+
+@define-color silver3rgb rgb(204, 204, 204);
+@define-color silver3 #CCCCCC;
+
+@define-color silverwhitergb rgb(242, 242, 242);
+@define-color silverwhite #F2F2F2;

@@ -1,0 +1,11 @@
+#window {
+    margin: 6px;
+    padding: 0 6px;
+
+    border-color: @white;
+    border-top: none;
+    border-bottom: none;
+    border-left: 2px solid;
+    border-right: 2px solid;
+    border-radius: 2px;
+}

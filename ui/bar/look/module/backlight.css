@@ -1,0 +1,18 @@
+#backlight {
+    margin: 6px;
+    padding: 0 8px;
+
+    background-color: @silverblack;
+    color: @white;
+
+    font-family: InterDisplay-ExtraBold;
+    font-weight: 800;
+
+    border: solid;
+    border-color: @white;
+    border-radius: 7px;
+    border-width: 2px;
+}
+
+#backlight:hover {
+}

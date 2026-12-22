@@ -1,0 +1,14 @@
+@define-color silverblackrgb rgb(53, 53, 53);
+@define-color silverblack #353535;
+
+@define-color whitergb rgb(255, 255, 255);
+@define-color white #FFFFFF;
+
+@define-color cyanrgb rgb(210, 215, 223);
+@define-color cyan #D2D7DF;
+
+@define-color greyrgb rgb(189, 187, 176);
+@define-color grey #BDBBB0;
+
+@define-color greydarkrgb rgb(138, 137, 124);
+@define-color greydark #8A897C;

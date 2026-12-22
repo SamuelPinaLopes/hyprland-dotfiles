@@ -1,6 +1,7 @@
-.env
-log-*
-*-log
-note-*.md
-notes-*.md
+*.env
+*log*
+note*
 add.md
+assets/font/SF_macOS/SF*.dmg
+token.env
+waybar_auto_hide/
