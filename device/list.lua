@@ -3,7 +3,9 @@ local all_devices = {}
 all_devices  = {
 
     keyboard    = "at-translated-set-2-keyboard-1",
-    touchpad    = "elan1200:00-04f3:309f-touchpad",
+    touchpad    = {
+        name    = "elan1200:00-04f3:309f-touchpad"
+    },
     screen      = "eDP-1",
     hdmi        = "HDMI-A-1",
     mouse       = {
