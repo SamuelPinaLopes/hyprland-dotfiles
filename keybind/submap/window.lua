@@ -1,7 +1,7 @@
 local ky    = require("keybind.keys")
 local dev   = require("device.list")
 
-hl.bind(ky.key.alt .. "+" .. ky.key.a, hl.dsp.submap("windowAction"))
+hl.bind(ky.modifier.alt .. "+" .. ky.key.a, hl.dsp.submap("windowAction"))
 
 hl.define_submap(
     "windowAction",
@@ -31,20 +31,20 @@ hl.define_submap(
         end
             -- only moves the window and keeps focus on current workspace
         for index = 1, 9, 1 do
-            hl.bind(ky.key.alt .. "+" .. tostring(index), hl.dsp.window.move({workspace = index, follow = false}))
+            hl.bind(ky.modifier.alt .. "+" .. tostring(index), hl.dsp.window.move({workspace = index, follow = false}))
         end
         
         -- (move to monitor) moves window and focus to anothe monitor
         for index = 1, 9, 1 do
-            hl.bind(ky.key.ctrl .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = true}))
+            hl.bind(ky.modifier.ctrl .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = true}))
         end
             -- only moves the window and keeps focus on current monitor
         for index = 1, 9, 1 do
-            hl.bind(ky.key.ctrl .. "+" .. ky.key.shift .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
+            hl.bind(ky.modifier.ctrl .. "+" .. ky.modifier.shift .. "+" .. tostring(index), hl.dsp.window.move({monitor = dev.hdmi, follow = false}))
         end
 
         -- restore to normal behaviour
-        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind(ky.modifier.esc, hl.dsp.submap("reset"))
         hl.bind("catchall", hl.dsp.submap("reset"))
     end
 )

@@ -11,7 +11,7 @@ hl.bind(ky.fkey.f6, function()
     -- Send the updated boolean value to your evaluation command
     hl.exec_cmd(string.format(
         [[hyprctl eval 'hl.device({name="%s", enabled=%s})']], 
-        dev.touchpad, 
+        dev.touchpad.name, 
         tostring(touchpad_enabled)
     ))
 end)

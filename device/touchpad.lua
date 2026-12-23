@@ -1,21 +1,21 @@
-local dev   = require("device.list")
-
--- Example per-device config
--- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
+local dev = require("device.list")
 
 hl.device(
     {
-        name = dev.touchpad,
+        name = dev.touchpad.name,
         sensitivity = 0.2,
         natural_scroll = false,
         scroll_factor = 0.30,
-        accel_profile = flat, -- adaptive or flat
+        accel_profile = flat,
         disable_while_typing = true,
+        --middle_button_emulation = false -- Emulate middle-click with left + right buttons
     }
 )
 
---hl.gesture({
---    fingers = 3,
---    direction = "horizontal",
---    action = "workspace"
---})
+hl.gesture(
+    {
+        fingers = 3,
+        direction = "horizontal",
+        action = "workspace"
+    }
+)
