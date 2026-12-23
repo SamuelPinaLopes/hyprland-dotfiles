@@ -2,7 +2,7 @@ local ky        = require("keybind.keys")
 local config    = require("program.configuration")
 require("keybind.function.main")
 
-hl.bind(ky.key.alt .. "+" .. ky.key.f, hl.dsp.submap("system"))
+hl.bind(ky.modifier.alt .. "+" .. ky.key.f, hl.dsp.submap("system"))
 
 hl.define_submap(
     "system",
@@ -26,7 +26,7 @@ hl.define_submap(
         hl.bind(ky.key.g, hl.dsp.exec_cmd(closeSubmap("systemctl hibernate")))
 
         -- exit submap
-        hl.bind(ky.key.esc, hl.dsp.submap("reset"))
+        hl.bind(ky.modifier.esc, hl.dsp.submap("reset"))
         hl.bind("catchall", hl.dsp.submap("reset"))
     
     end
