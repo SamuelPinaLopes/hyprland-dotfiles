@@ -25,6 +25,9 @@ hl.define_submap(
         -- hibernate
         hl.bind(ky.key.g, hl.dsp.exec_cmd(closeSubmap("systemctl hibernate")))
 
+        -- reload hyprland config
+        hl.bind(ky.modifier.shift .. "+" .. ky.key.r, hl.dsp.exec_cmd(closeSubmap("hyprctl reload")))
+
         -- exit submap
         hl.bind(ky.modifier.esc, hl.dsp.submap("reset"))
         hl.bind("catchall", hl.dsp.submap("reset"))
