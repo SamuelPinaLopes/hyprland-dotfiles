@@ -26,7 +26,7 @@ hl.define_submap(
         hl.bind(ky.key.g, hl.dsp.exec_cmd(closeSubmap("systemctl hibernate")))
 
         -- reload hyprland config
-        hl.bind(ky.modifier.shift .. "+" .. ky.key.r, hl.dsp.exec_cmd(closeSubmap("hyprctl reload")))
+        hl.bind(ky.modifier.shift .. "+" .. ky.key.r, hl.dsp.exec_cmd(closeSubmap("hyprctl reload && pkill waybar && waybar --config " .. config.waybar.config .. " --style " .. config.waybar.style)))
 
         -- exit submap
         hl.bind(ky.modifier.esc, hl.dsp.submap("reset"))
