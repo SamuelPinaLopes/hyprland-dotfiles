@@ -15,13 +15,13 @@
 }
 
 #battery.good {
-    color: @silver3;
+    border-color: @silver3;
 }
 #battery.warning {
-    color: @greydark;
+    border-color: @greydark;
 }
 #battery.critical {
-    color: @red;
+    border-color: @red;
 }
 
 #battery.charging,
