@@ -30,6 +30,10 @@ hl.define_submap(
         -- zed code editor
         hl.bind(ky.modifier.shift .. "+" .. ky.key.z, hl.dsp.exec_cmd(closeSubmap(program.zed)))
 
+        -- Steam Games
+        hl.bind(ky.key.s, hl.dsp.exec_cmd(closeSubmap("flatpak run " .. program.steam)))
+        hl.bind(ky.modifier.shift .. "+" .. ky.key.s, hl.dsp.exec_cmd(closeSubmap("flatpak kill " .. program.steam)))
+
         -- restore to normal behaviour
         hl.bind(ky.modifier.esc, hl.dsp.submap("reset"))
         hl.bind(ky.modifier.alt .. "+" .. ky.key.w, hl.dsp.submap("reset"))
