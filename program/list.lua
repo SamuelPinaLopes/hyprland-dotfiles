@@ -9,5 +9,7 @@ return {
     zed             = "zed",
     localsend       = "localsend",
     steam           = "com.valvesoftware.Steam",
+    sklauncher      = "sklauncher",
+    audacity        = "audacity",
 
 }
