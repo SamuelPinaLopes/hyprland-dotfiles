@@ -29,7 +29,7 @@ hl.curve(
 -- springs
 hl.curve("easy",     {type = "spring", mass = 1.1, stiffness = 240.50, damping = 17.20})
 
-hl.curve("bounceIt", {type = "spring", mass = 0.78, stiffness = 170.80, damping = 19.50})
+hl.curve("bounceIt", {type = "spring", mass = 1, stiffness = 119, damping = 19})
 
 hl.curve("kick",     {type = "spring", mass = 0.70, stiffness = 300, damping = 28.94}) -- hits harder
 
