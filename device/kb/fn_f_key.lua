@@ -10,7 +10,7 @@ return {
     ,f8 = ""
     ,f9 = ""
     ,f10 = "XF86WebCam"
-    ,f11 = ""
+    ,f11 = "Super_L"
     ,f12 = "XF86Launch1"
 
     ,delete = "Delete"
