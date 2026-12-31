@@ -4,7 +4,7 @@ local dev   = require("device.list")
 -- Keep track of the current state (assume it starts enabled)!!!!!!!!!!!
 local touchpad_enabled = true
 
-hl.bind(ky.fkey.f6, function()
+hl.bind(ky.fnkey.f6, function()
     -- Flip the state
     touchpad_enabled = not touchpad_enabled
     
