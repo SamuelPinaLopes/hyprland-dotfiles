@@ -27,7 +27,8 @@ hl.define_submap(
 
         -- reload system configuration
         local hyprland = " hyprctl reload "
-        local waybar = " /usr/bin/python " .. os.getenv("HOME") .. "/hypr/assets/script/check/waybar.py  waybar --config " .. config.waybar.config .. " --style " .. config.waybar.style
+        local script = " /usr/bin/python " .. os.getenv("HOME") .. "/hypr/assets/script/check/waybar.py "
+        local waybar = script .. " waybar --config " .. config.waybar.config .. " --style " .. config.waybar.style
         hl.bind(ky.modifier.shift .. "+" .. ky.key.r, hl.dsp.exec_cmd(closeSubmap(hyprland .. " && " .. waybar)))
 
         -- exit submap
