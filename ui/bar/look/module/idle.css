@@ -17,8 +17,8 @@
 }
 
 #idle_inhibitor.activated {
-    background-color: @silver2;
-    color: @greydark;
+    color: @white;
+    border-color: @silver1;
 }
 
 #idle_inhibitor:hover {

@@ -15,30 +15,31 @@
 #power-profiles-daemon.performance {
     border-color: @red;
 
-    margin: 6px 5px;
+    margin: 6px 4px;
 
-    padding-left: 8px;
-    padding-right: 9px;
+    padding-left: 9px;
+    padding-right: 10px;
 
     border-width: 3px;
 }
 #power-profiles-daemon.balanced {
     border-color: @white;
 
-    margin: 6px 4px;
+    margin: 6px 3px;
 
     padding-left: 7px;
     padding-right: 14px;
 
-    border-width: 2px;
+    border-width: 3px;
 }
 #power-profiles-daemon.power-saver {
     border-color: #30882E;
 
-    margin: 5px 4px;
+    margin: 5px 3px;
     
-    padding-left: 7px;
-    padding-right: 12px;
+    padding-left: 8px;
+    padding-right: 13px;
+    padding-bottom: 1px;
 
     border-width: 3px;
 }
